@@ -1,0 +1,15 @@
+service:
+  name: LaundryPulse
+  environment: development
+  heartbeat_interval_sec: 5
+
+mqtt:
+  broker_host: 127.0.0.1
+  broker_port: 1883
+  topic_prefix: laundrypulse/site01
+
+devices:
+  - washer_01
+  - washer_02
+  - dryer_01
+  - scale_01
