@@ -71,3 +71,17 @@
 | `curl -v` | Make an HTTP request and print verbose request/response headers and body. | `curl -v http://127.0.0.1:8080/` |
 | `dig` | Query DNS servers to resolve domain names to IP addresses. | `dig +short github.com` |
 | `nc -zv` | Probe whether a specific TCP port on a host is open and accepting connections. | `nc -zv 127.0.0.1 1883` |
+
+## Git and GitHub (Day 8)
+
+| Command | Purpose | Example |
+| :--- | :--- | :--- |
+| `git status` | Show staged, unstaged, and untracked files in the working tree. | `git status` |
+| `git add` | Stage file changes for the next commit. | `git add .` |
+| `git commit -m` | Record staged changes in repository history with a message. | `git commit -m "feat: add config loader"` |
+| `git log --oneline` | Display a compact single-line summary of commit history. | `git log --oneline -n 5` |
+| `git branch` | List, create, or delete local branches. | `git branch -a` |
+| `git switch` | Switch between branches (`-c` creates a new branch). | `git switch main` |
+| `git merge` | Merge changes from a target branch into your current branch. | `git merge docs/add-git-notes` |
+| `git push` | Upload local branch commits to the remote GitHub repository. | `git push -u origin main` |
+| `git pull` | Fetch and integrate changes from the remote repository into your local branch. | `git pull origin main` |
